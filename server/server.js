@@ -7,7 +7,7 @@ import authRouter from './routes/authRoutes.js'
 import userRouter from './routes/userRoutes.js';
 
 const app = express()
-const allowedOrigins = ['http://localhost:5173' ]
+const allowedOrigins = ['https://mern-authentication-system-frontend-fql2.onrender.com' ]
 app.use(express.json())
 app.use(cookieParser())
 app.use(cors({ origin: allowedOrigins, credentials: true }))
